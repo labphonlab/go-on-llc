@@ -11,11 +11,11 @@ export const home = {
     en: "Connecting speech, language and education\nthrough research and practice.",
   },
   intro: {
-    ja: "語音研究所は、音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行っています。研究で得た知見をソフトウェアと教材のかたちにし、その土台となったデータと解析コードを公開しています。",
-    en: "Go-on Research Institute works across speech, language, education and technology, combining research, teaching and the making of content. What is learned in research takes shape as software and teaching materials, and the data and analysis code underneath it are published.",
+    ja: "語音研究所は、石原　健が音声学・音韻論の研究と、その成果にもとづく執筆・講演・教材制作を行っている場です。研究で得た知見をソフトウェアと書籍のかたちにし、その土台となったデータと解析コードを公開しています。",
+    en: "Go-on Research Institute is where Takeshi Ishihara does research in phonetics and phonology, and the writing, teaching and software that follow from it. What is learned in research takes shape as books and applications, and the data and analysis code underneath it are published.",
   },
   ctaProducts: { ja: "プロダクトを見る", en: "See our software" },
-  ctaServices: { ja: "事業内容", en: "What we do" },
+  ctaServices: { ja: "活動を見る", en: "What happens here" },
   ctaContact: { ja: "お問い合わせ", en: "Contact" },
   productsHeading: { ja: "プロダクト", en: "Software" },
   productsAll: { ja: "すべて見る", en: "See all" },
@@ -23,49 +23,34 @@ export const home = {
     ja: "いずれもサイトからの一般配布は行っていません。ご利用のご希望はお問い合わせください。このほかに開発中のものがあり、プロダクトのページにその旨を明記して掲載しています。",
     en: "None of these are distributed publicly from this site — please get in touch if you would like to use one. Others are still in development; they are listed on the software page and marked as such.",
   },
-  servicesHeading: { ja: "事業内容", en: "What we do" },
+  servicesHeading: { ja: "活動", en: "What happens here" },
   services: [
     {
-      t: {
-        ja: "ソフトウェアの企画・制作・販売",
-        en: "Software: planning, development and sale",
-      },
+      t: { ja: "音声学・音韻論の研究", en: "Research in phonetics and phonology" },
       d: {
-        ja: "音声・映像を扱うソフトウェアおよびWebアプリケーションの企画から制作、販売まで。",
-        en: "Software and web applications that work with audio and video, from planning through development to sale.",
-      },
-      href: "/products",
-      cta: { ja: "プロダクトを見る", en: "See our software" },
-    },
-    {
-      t: { ja: "学術出版物の発行", en: "Academic publishing" },
-      d: {
-        ja: "音声学・言語学・言語教育を中心とした書籍・電子書籍の編集と発行。",
-        en: "Editing and publishing books and ebooks, chiefly in phonetics, linguistics and language education.",
-      },
-      href: "/books",
-      cta: { ja: "出版を見る", en: "See our publishing" },
-    },
-    {
-      t: { ja: "オンライン教育・研修", en: "Online education and training" },
-      d: {
-        ja: "語学・発音・データ分析などのオンライン講座および研修の企画・運営。",
-        en: "Planning and running online courses and training in languages, pronunciation and data analysis.",
-      },
-      href: "/contact",
-      cta: { ja: "相談する", en: "Talk to us" },
-    },
-    {
-      t: {
-        ja: "研究・調査・コンサルティング",
-        en: "Research, investigation and consulting",
-      },
-      d: {
-        ja: "情報技術と音響分析を活用した研究・調査、および専門的コンサルティング。",
-        en: "Research and investigation drawing on information technology and acoustic analysis, and specialist consulting.",
+        ja: "自発音声コーパスを用いた実証研究。論文に伴う集計データと解析コードを公開しています。",
+        en: "Empirical work on spontaneous speech corpora, with the aggregate data and analysis code published alongside each paper.",
       },
       href: "/research",
-      cta: { ja: "研究を見る", en: "See our research" },
+      cta: { ja: "研究を見る", en: "See the research" },
+    },
+    {
+      t: { ja: "専門書の執筆", en: "Writing" },
+      d: {
+        ja: "音声学・言語学・言語教育を中心とした書籍・電子書籍の執筆と編集。",
+        en: "Books and ebooks written and edited, chiefly in phonetics, linguistics and language education.",
+      },
+      href: "/books",
+      cta: { ja: "出版を見る", en: "See the books" },
+    },
+    {
+      t: { ja: "教育用ソフトウェアの制作", en: "Educational software" },
+      d: {
+        ja: "研究で必要になった道具を、学習と授業でそのまま使えるかたちにしています。",
+        en: "The instruments this research needs, made usable in teaching and in the classroom.",
+      },
+      href: "/products",
+      cta: { ja: "プロダクトを見る", en: "See the software" },
     },
   ],
   researchHeading: { ja: "研究とデータ公開", en: "Research and open data" },
@@ -186,10 +171,10 @@ export const research = {
     ja: "その他のリポジトリは GitHub にまとめています。",
     en: "Other repositories are collected on GitHub.",
   },
-  collabHeading: { ja: "共同研究・受託", en: "Collaboration and commissioned work" },
+  collabHeading: { ja: "共同研究", en: "Collaboration" },
   collabBody: {
-    ja: "音響分析を伴う調査、コーパス構築・アノテーション設計、統計モデリングの設計と実装についてご相談を承ります。",
-    en: "We take enquiries about studies involving acoustic analysis, corpus construction and annotation design, and the design and implementation of statistical models.",
+    ja: "音響分析を伴う調査、コーパス構築・アノテーション設計、統計モデリングについて、研究上のご相談を承ります。",
+    en: "Enquiries are welcome on studies involving acoustic analysis, corpus construction and annotation design, and statistical modelling.",
   },
 } as const;
 
@@ -197,7 +182,7 @@ export const support = {
   eyebrow: "support",
   title: { ja: "サポート", en: "Support" },
   lead: {
-    ja: "当研究所の製品についてのご質問、不具合のご報告、ご要望をお受けします。個人・法人を問わずご利用いただけます。対応言語は日本語および英語です。",
+    ja: "当研究所の製品についてのご質問、不具合のご報告、ご要望をお受けします。対応言語は日本語および英語です。",
     en: "We take questions, bug reports and requests about our products, from individuals and organisations alike. We reply in Japanese or English.",
   },
   deskHeading: { ja: "お問い合わせ窓口", en: "Where to write" },
@@ -340,13 +325,13 @@ export const about = {
   eyebrow: "about",
   title: { ja: "運営者について", en: "About" },
   lead: {
-    ja: "音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行っています。",
-    en: "We work across speech, language, education and technology, combining research, teaching and the making of content.",
+    ja: "音声学・音韻論の研究と、その成果にもとづく執筆・講演・教材制作を行っています。",
+    en: "Research in phonetics and phonology, and the writing, teaching and materials that follow from it.",
   },
   rows: {
     company: { ja: "名称", en: "Name" },
     representative: { ja: "運営者", en: "Operator" },
-    business: { ja: "事業内容", en: "Activities" },
+    business: { ja: "活動内容", en: "Activities" },
     contact: { ja: "お問い合わせ", en: "Contact" },
     email: { ja: "メールアドレス", en: "Email" },
   },
@@ -354,8 +339,8 @@ export const about = {
     company: { ja: "語音研究所（Go-on Research Institute）", en: "Go-on Research Institute (語音研究所)" },
     representative: { ja: "石原　健", en: "Takeshi Ishihara" },
     business: {
-      ja: "ソフトウェアの企画・制作・販売／学術出版物の発行／オンライン教育・研修／研究・調査・コンサルティング",
-      en: "Software planning, development and sale / academic publishing / online education and training / research, investigation and consulting",
+      ja: "音声学・音韻論の研究とデータ公開／専門書の執筆／講演・セミナー／教育用ソフトウェアの制作",
+      en: "Research in phonetics and phonology with open data / writing specialist books / talks and seminars / building educational software",
     },
     contact: { ja: "本サイトのフォーム", en: "The form on this site" },
     email: { ja: "info@goonresearch.jp", en: "info@goonresearch.jp" },
@@ -706,8 +691,8 @@ export const form = {
       needsRepro: false,
     },
     {
-      ja: "共同研究・受託のご相談",
-      en: "Research collaboration or commissioned work",
+      ja: "共同研究のご相談",
+      en: "Research collaboration",
       needsProduct: false,
       needsRepro: false,
     },

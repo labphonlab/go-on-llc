@@ -182,7 +182,7 @@
 }
 
 @layer components {
-  /* セクションの小見出し（"products" / "事業内容" 等）。 */
+  /* セクションの小見出し（"products" / "活動" 等）。 */
   .eyebrow {
     font-size: 0.75rem;
     line-height: 1.4;
