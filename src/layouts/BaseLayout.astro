@@ -16,12 +16,12 @@ interface Props {
 
 const DEFAULTS = {
   title: {
-    ja: "合同会社語音 | Go-on LLC — 音声・言語・教育",
-    en: "Go-on LLC — speech, language, education",
+    ja: "語音研究所 | Go-on Research Institute — 音声・言語・教育",
+    en: "Go-on Research Institute — speech, language, education",
   },
   description: {
-    ja: "合同会社語音（Go-on LLC）は、音声・言語・教育・情報技術を軸に、音声分析ソフトウェアと語学学習アプリの開発、書籍の発行、音声学の研究とデータ公開を行う法人です。",
-    en: "Go-on LLC works across speech, language, education and technology: developing speech analysis software and language-learning applications, publishing books, and carrying out phonetic research with open data.",
+    ja: "語音研究所（Go-on Research Institute）は、石原　健による音声学・音韻論の研究と、その成果にもとづく専門書の執筆、講演、教育用ソフトウェアの制作の場です。論文に伴うデータと解析コードを公開しています。",
+    en: "Go-on Research Institute is where Takeshi Ishihara does research in phonetics and phonology, and the specialist writing, talks and educational software that follow from it, with the data and analysis code behind each paper published openly.",
   },
 };
 
@@ -37,24 +37,22 @@ const pageDescription = description ?? t(DEFAULTS.description, lang);
 const canonical = new URL(u(path, lang), Astro.site).href;
 const ogImage = new URL(u("/og.png"), Astro.site).href;
 
-const organization = {
+// 法人ではなく個人事業（屋号：語音研究所）なので Person で表す。
+// 住所・電話は載せない——特商法の表記で「請求があれば遅滞なく開示」とした以上、
+// 構造化データで自宅住所を常時公開しては意味がない。
+const operator = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "合同会社語音",
-  alternateName: "Go-on LLC",
+  "@type": "Person",
+  name: "石原 健",
+  alternateName: "Takeshi Ishihara",
   url: new URL(u("/"), Astro.site).href,
-  logo: ogImage,
+  image: ogImage,
   description: t(DEFAULTS.description, "ja"),
-  address: {
-    "@type": "PostalAddress",
-    postalCode: "170-0012",
-    addressRegion: "東京都",
-    addressLocality: "豊島区",
-    streetAddress: "上池袋4-10-8-709",
-    addressCountry: "JP",
+  brand: {
+    "@type": "Brand",
+    name: "語音研究所",
+    alternateName: "Go-on Research Institute",
   },
-  telephone: "+81-70-9481-0649",
-  founder: { "@type": "Person", name: "石原 健" },
   knowsAbout: ["音声学", "音韻論", "音声分析", "言語教育", "コーパス言語学"],
 };
 ---
@@ -113,7 +111,7 @@ const organization = {
       和文は端末のフォントにまかせている。
     -->
 
-    <script type="application/ld+json" set:html={JSON.stringify(organization)} />
+    <script type="application/ld+json" set:html={JSON.stringify(operator)} />
   </head>
   <body>
     <a

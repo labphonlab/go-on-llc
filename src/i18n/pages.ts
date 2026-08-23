@@ -3,7 +3,7 @@ import type { L } from "./index";
 /** ページ本文の対訳。.astro 側はここから引くだけにして、記事を書く場所を1つにする。 */
 
 export const home = {
-  eyebrow: "go-on llc",
+  eyebrow: "go-on research institute",
   reading: { ja: "ごおん", en: "go-on" },
   gloss: { ja: "speech sound", en: "speech sound" },
   lead: {
@@ -11,11 +11,11 @@ export const home = {
     en: "Connecting speech, language and education\nthrough research and practice.",
   },
   intro: {
-    ja: "合同会社語音は、音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行う法人です。研究で得た知見をソフトウェアと教材のかたちにし、その土台となったデータと解析コードを公開しています。",
-    en: "Go-on LLC works across speech, language, education and technology, combining research, teaching and the making of content. What we learn in research takes shape as software and teaching materials, and the data and analysis code underneath it are published.",
+    ja: "語音研究所は、石原　健が音声学・音韻論の研究と、その成果にもとづく執筆・講演・教材制作を行っている場です。研究で得た知見をソフトウェアと書籍のかたちにし、その土台となったデータと解析コードを公開しています。",
+    en: "Go-on Research Institute is where Takeshi Ishihara does research in phonetics and phonology, and the writing, teaching and software that follow from it. What is learned in research takes shape as books and applications, and the data and analysis code underneath it are published.",
   },
   ctaProducts: { ja: "プロダクトを見る", en: "See our software" },
-  ctaServices: { ja: "事業内容", en: "What we do" },
+  ctaServices: { ja: "活動を見る", en: "What happens here" },
   ctaContact: { ja: "お問い合わせ", en: "Contact" },
   productsHeading: { ja: "プロダクト", en: "Software" },
   productsAll: { ja: "すべて見る", en: "See all" },
@@ -23,49 +23,34 @@ export const home = {
     ja: "いずれもサイトからの一般配布は行っていません。ご利用のご希望はお問い合わせください。このほかに開発中のものがあり、プロダクトのページにその旨を明記して掲載しています。",
     en: "None of these are distributed publicly from this site — please get in touch if you would like to use one. Others are still in development; they are listed on the software page and marked as such.",
   },
-  servicesHeading: { ja: "事業内容", en: "What we do" },
+  servicesHeading: { ja: "活動", en: "What happens here" },
   services: [
     {
-      t: {
-        ja: "ソフトウェアの企画・制作・販売",
-        en: "Software: planning, development and sale",
-      },
+      t: { ja: "音声学・音韻論の研究", en: "Research in phonetics and phonology" },
       d: {
-        ja: "音声・映像を扱うソフトウェアおよびWebアプリケーションの企画から制作、販売まで。",
-        en: "Software and web applications that work with audio and video, from planning through development to sale.",
-      },
-      href: "/products",
-      cta: { ja: "プロダクトを見る", en: "See our software" },
-    },
-    {
-      t: { ja: "学術出版物の発行", en: "Academic publishing" },
-      d: {
-        ja: "音声学・言語学・言語教育を中心とした書籍・電子書籍の編集と発行。",
-        en: "Editing and publishing books and ebooks, chiefly in phonetics, linguistics and language education.",
-      },
-      href: "/books",
-      cta: { ja: "出版を見る", en: "See our publishing" },
-    },
-    {
-      t: { ja: "オンライン教育・研修", en: "Online education and training" },
-      d: {
-        ja: "語学・発音・データ分析などのオンライン講座および研修の企画・運営。",
-        en: "Planning and running online courses and training in languages, pronunciation and data analysis.",
-      },
-      href: "/contact",
-      cta: { ja: "相談する", en: "Talk to us" },
-    },
-    {
-      t: {
-        ja: "研究・調査・コンサルティング",
-        en: "Research, investigation and consulting",
-      },
-      d: {
-        ja: "情報技術と音響分析を活用した研究・調査、および専門的コンサルティング。",
-        en: "Research and investigation drawing on information technology and acoustic analysis, and specialist consulting.",
+        ja: "自発音声コーパスを用いた実証研究。論文に伴う集計データと解析コードを公開しています。",
+        en: "Empirical work on spontaneous speech corpora, with the aggregate data and analysis code published alongside each paper.",
       },
       href: "/research",
-      cta: { ja: "研究を見る", en: "See our research" },
+      cta: { ja: "研究を見る", en: "See the research" },
+    },
+    {
+      t: { ja: "専門書の執筆", en: "Writing" },
+      d: {
+        ja: "音声学・言語学・言語教育を中心とした書籍・電子書籍の執筆と編集。",
+        en: "Books and ebooks written and edited, chiefly in phonetics, linguistics and language education.",
+      },
+      href: "/books",
+      cta: { ja: "出版を見る", en: "See the books" },
+    },
+    {
+      t: { ja: "教育用ソフトウェアの制作", en: "Educational software" },
+      d: {
+        ja: "研究で必要になった道具を、学習と授業でそのまま使えるかたちにしています。",
+        en: "The instruments this research needs, made usable in teaching and in the classroom.",
+      },
+      href: "/products",
+      cta: { ja: "プロダクトを見る", en: "See the software" },
     },
   ],
   researchHeading: { ja: "研究とデータ公開", en: "Research and open data" },
@@ -76,7 +61,7 @@ export const home = {
   researchCta: { ja: "研究を見る", en: "See our research" },
   supportHeading: { ja: "サポート", en: "Support" },
   supportBody: {
-    ja: "当社プロダクトについてのご質問、不具合のご報告、ご要望をお受けします。製品ごとの注意点、動作環境、データの取り扱いもサポートページにまとめています。",
+    ja: "当研究所プロダクトについてのご質問、不具合のご報告、ご要望をお受けします。製品ごとの注意点、動作環境、データの取り扱いもサポートページにまとめています。",
     en: "We take questions, bug reports and requests about our software. The support page also covers product-specific notes, system requirements and how data is handled.",
   },
   supportCta: { ja: "サポートを見る", en: "Go to support" },
@@ -186,10 +171,10 @@ export const research = {
     ja: "その他のリポジトリは GitHub にまとめています。",
     en: "Other repositories are collected on GitHub.",
   },
-  collabHeading: { ja: "共同研究・受託", en: "Collaboration and commissioned work" },
+  collabHeading: { ja: "共同研究", en: "Collaboration" },
   collabBody: {
-    ja: "音響分析を伴う調査、コーパス構築・アノテーション設計、統計モデリングの設計と実装についてご相談を承ります。",
-    en: "We take enquiries about studies involving acoustic analysis, corpus construction and annotation design, and the design and implementation of statistical models.",
+    ja: "音響分析を伴う調査、コーパス構築・アノテーション設計、統計モデリングについて、研究上のご相談を承ります。",
+    en: "Enquiries are welcome on studies involving acoustic analysis, corpus construction and annotation design, and statistical modelling.",
   },
 } as const;
 
@@ -197,7 +182,7 @@ export const support = {
   eyebrow: "support",
   title: { ja: "サポート", en: "Support" },
   lead: {
-    ja: "当社の製品についてのご質問、不具合のご報告、ご要望をお受けします。個人・法人を問わずご利用いただけます。対応言語は日本語および英語です。",
+    ja: "当研究所の製品についてのご質問、不具合のご報告、ご要望をお受けします。対応言語は日本語および英語です。",
     en: "We take questions, bug reports and requests about our products, from individuals and organisations alike. We reply in Japanese or English.",
   },
   deskHeading: { ja: "お問い合わせ窓口", en: "Where to write" },
@@ -273,7 +258,7 @@ export const support = {
         en: "Is my recorded audio or entered data sent anywhere?",
       },
       a: {
-        ja: "送信しません。音声分析アプリの解析は端末内で完結し、Webツールの入力値・読み込んだ音声ファイル・測定結果はブラウザ内だけで処理されます。当社は閲覧者を追跡するCookieやアクセス解析ツールも使用していません。",
+        ja: "送信しません。音声分析アプリの解析は端末内で完結し、Webツールの入力値・読み込んだ音声ファイル・測定結果はブラウザ内だけで処理されます。当研究所は閲覧者を追跡するCookieやアクセス解析ツールも使用していません。",
         en: "No. Analysis in our speech applications completes on your device, and in the web tools the values you enter, the audio you load and the results are processed entirely in the browser. We also use no tracking cookies and no analytics.",
       },
       link: { label: { ja: "プライバシーポリシーを見る", en: "Read the privacy policy" }, href: "/privacy" },
@@ -285,7 +270,7 @@ export const support = {
         en: "I lost the data I was working on.",
       },
       a: {
-        ja: "Webツールは結果をブラウザ内にしか保持しません。ページを閉じる・再読み込みする・別のページへ移動すると、その回のデータは失われます。復元はできないため、測定や試行が終わった時点で PNG・CSV に書き出してください。当社側にはデータが残らないため、こちらから復元することもできません。",
+        ja: "Webツールは結果をブラウザ内にしか保持しません。ページを閉じる・再読み込みする・別のページへ移動すると、その回のデータは失われます。復元はできないため、測定や試行が終わった時点で PNG・CSV に書き出してください。当研究所側にはデータが残らないため、こちらから復元することもできません。",
         en: "The web tools hold results only in the browser. Closing the page, reloading it or navigating away loses that session. Nothing can be recovered, so export to PNG or CSV as soon as a set of measurements or trials is finished. No data reaches us either, so we cannot restore it for you.",
       },
     },
@@ -296,7 +281,7 @@ export const support = {
         en: "Where do I handle a purchase or refund?",
       },
       a: {
-        ja: "App Store で販売する製品およびアプリ内課金の決済・返金は Apple が管理しています。返金のご依頼は Apple のサポート（reportaproblem.apple.com）へお申し出ください。購入内容についてのご質問は当社でもお答えします。",
+        ja: "App Store で販売する製品およびアプリ内課金の決済・返金は Apple が管理しています。返金のご依頼は Apple のサポート（reportaproblem.apple.com）へお申し出ください。購入内容についてのご質問は当研究所でもお答えします。",
         en: "Payment and refunds for anything sold through the App Store, including in-app purchases, are managed by Apple. Request refunds through Apple support at reportaproblem.apple.com. We are happy to answer questions about what a purchase includes.",
       },
     },
@@ -318,7 +303,7 @@ export const support = {
         en: "Can the software be adapted for my study?",
       },
       a: {
-        ja: "刺激リストや選択肢の差し替えなど、研究目的での調整はご相談ください。用途をうかがったうえで、対応できる範囲をお伝えします。ご自身で改変されたものについては、当社のサポート対象外となる点をご了承ください。",
+        ja: "刺激リストや選択肢の差し替えなど、研究目的での調整はご相談ください。用途をうかがったうえで、対応できる範囲をお伝えします。ご自身で改変されたものについては、当研究所のサポート対象外となる点をご了承ください。",
         en: "Adjustments for research — swapping the stimulus list or response options, for instance — are open to discussion. Tell us the intended use and we will say what we can do. Note that versions you modify yourself fall outside our support.",
       },
     },
@@ -338,39 +323,32 @@ export const support = {
 
 export const about = {
   eyebrow: "about",
-  title: { ja: "会社概要", en: "About" },
+  title: { ja: "運営者について", en: "About" },
   lead: {
-    ja: "音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行っています。",
-    en: "We work across speech, language, education and technology, combining research, teaching and the making of content.",
+    ja: "音声学・音韻論の研究と、その成果にもとづく執筆・講演・教材制作を行っています。",
+    en: "Research in phonetics and phonology, and the writing, teaching and materials that follow from it.",
   },
   rows: {
-    company: { ja: "会社名", en: "Company" },
-    address: { ja: "所在地", en: "Address" },
-    phone: { ja: "電話番号", en: "Telephone" },
-    representative: { ja: "代表社員", en: "Representative" },
-    business: { ja: "事業内容", en: "Activities" },
+    company: { ja: "名称", en: "Name" },
+    representative: { ja: "運営者", en: "Operator" },
+    business: { ja: "活動内容", en: "Activities" },
     contact: { ja: "お問い合わせ", en: "Contact" },
     email: { ja: "メールアドレス", en: "Email" },
   },
   values: {
-    company: { ja: "合同会社語音（Go-on LLC）", en: "Go-on LLC (合同会社語音)" },
-    address: {
-      ja: "〒170-0012 東京都豊島区上池袋4-10-8-709",
-      en: "4-10-8-709 Kamiikebukuro, Toshima-ku, Tokyo 170-0012, Japan",
-    },
-    phone: { ja: "070-9481-0649", en: "+81 70-9481-0649" },
-    representative: { ja: "石原 健", en: "Takeshi Ishihara" },
+    company: { ja: "語音研究所（Go-on Research Institute）", en: "Go-on Research Institute (語音研究所)" },
+    representative: { ja: "石原　健", en: "Takeshi Ishihara" },
     business: {
-      ja: "ソフトウェアの企画・制作・販売／学術出版物の発行／オンライン教育・研修／研究・調査・コンサルティング",
-      en: "Software planning, development and sale / academic publishing / online education and training / research, investigation and consulting",
+      ja: "音声学・音韻論の研究とデータ公開／専門書の執筆／講演・セミナー／教育用ソフトウェアの制作",
+      en: "Research in phonetics and phonology with open data / writing specialist books / talks and seminars / building educational software",
     },
     contact: { ja: "本サイトのフォーム", en: "The form on this site" },
     email: { ja: "info@goonresearch.jp", en: "info@goonresearch.jp" },
   },
-  nameHeading: { ja: "社名について", en: "On the name" },
+  nameHeading: { ja: "名称について", en: "On the name" },
   nameBody: {
-    ja: "「語音」は、言語を成り立たせている音そのもの——speech sound——を指します。読みは /ɡo.oɴ/。研究の対象と、つくるものの対象が同じ言葉で言い表せることを社名にしました。",
-    en: "語音 (go-on, /ɡo.oɴ/) means speech sound: the sounds out of which language is made. We took it as our name because the same word names both what we study and what we build.",
+    ja: "「語音」は、言語を成り立たせている音そのもの——speech sound——を指します。読みは /ɡo.oɴ/。研究の対象と、つくるものの対象が同じ言葉で言い表せることを名称にしました。",
+    en: "語音 (go-on, /ɡo.oɴ/) means speech sound: the sounds out of which language is made. It was taken as the name because the same word names both what is studied here and what is built here.",
   },
   workHeading: { ja: "何をしているか", en: "What we do" },
   workBody1: {
@@ -434,7 +412,7 @@ export const legal = {
     en: "Commercial Transactions Disclosure and Privacy Policy",
   },
   lead: {
-    ja: "合同会社語音の特定商取引法に基づく表記、および個人情報の取り扱いについて。",
+    ja: "語音研究所の特定商取引法に基づく表記、および個人情報の取り扱いについて。",
     en: "Disclosure under Japan's Act on Specified Commercial Transactions, and how we handle personal information.",
   },
   authoritative: {
@@ -446,17 +424,35 @@ export const legal = {
     en: "Disclosure under the Act on Specified Commercial Transactions",
   },
   tokushoho: [
-    { k: { ja: "事業者名", en: "Business name" }, v: { ja: "合同会社語音", en: "Go-on LLC (合同会社語音)" } },
-    { k: { ja: "代表社員", en: "Representative" }, v: { ja: "石原 健", en: "Takeshi Ishihara" } },
+    {
+      k: { ja: "販売事業者名", en: "Business name" },
+      v: { ja: "石原　健（屋号：語音研究所）", en: "Takeshi Ishihara (trading as Go-on Research Institute)" },
+    },
+    {
+      k: { ja: "運営統括責任者", en: "Managing officer" },
+      v: { ja: "石原　健", en: "Takeshi Ishihara" },
+    },
+    // 個人事業のため登記上の所在地がない。特商法は個人事業主について、請求があれば
+    // 遅滞なく開示する旨を表示すれば住所・電話番号の記載を省略できる扱いとしている。
+    // 自宅住所と個人携帯を常時公開しないために、この方式を採る。
+    // 請求は下記メールおよび問い合わせフォームで受け、遅滞なく回答すること。
     {
       k: { ja: "所在地", en: "Address" },
       v: {
-        ja: "〒170-0012 東京都豊島区上池袋4-10-8-709",
-        en: "4-10-8-709 Kamiikebukuro, Toshima-ku, Tokyo 170-0012, Japan",
+        ja: "ご請求をいただいた場合、遅滞なく開示いたします",
+        en: "Disclosed without delay upon request",
       },
     },
-    { k: { ja: "電話番号", en: "Telephone" }, v: { ja: "070-9481-0649", en: "+81 70-9481-0649" } },
     {
+      k: { ja: "電話番号", en: "Telephone" },
+      v: {
+        ja: "ご請求をいただいた場合、遅滞なく開示いたします",
+        en: "Disclosed without delay upon request",
+      },
+    },
+    {
+      // goonresearch.jp は個人へ引き継ぐドメインなので、このアドレスはそのまま使える。
+      // 別のアドレスへ変えるときは、App Store Connect のサポート情報も揃えること。
       k: { ja: "メールアドレス", en: "Email" },
       v: { ja: "info@goonresearch.jp", en: "info@goonresearch.jp" },
       mailto: true,
@@ -494,14 +490,14 @@ export const legal = {
     {
       k: { ja: "返品・キャンセル", en: "Returns and cancellation" },
       v: {
-        ja: "デジタル商品の性質上、当社からの直接の返金は承っておりません。App Store 経由でご購入の場合、返金は Apple のポリシーに従い、Apple のサポート（reportaproblem.apple.com）へお申し出ください。",
+        ja: "デジタル商品の性質上、当研究所からの直接の返金は承っておりません。App Store 経由でご購入の場合、返金は Apple のポリシーに従い、Apple のサポート（reportaproblem.apple.com）へお申し出ください。",
         en: "Being digital goods, these are not refunded directly by us. For App Store purchases, refunds follow Apple's policy — request them through Apple support at reportaproblem.apple.com.",
       },
     },
     {
       k: { ja: "商品代金以外の必要料金", en: "Charges besides the price" },
       v: {
-        ja: "ダウンロードおよびご利用に必要な通信料は、お客様のご負担となります。当社が別途手数料を請求することはありません。",
+        ja: "ダウンロードおよびご利用に必要な通信料は、お客様のご負担となります。当研究所が別途手数料を請求することはありません。",
         en: "You bear the cost of the data connection needed to download and use the product. We charge no additional fees.",
       },
     },
@@ -527,35 +523,35 @@ export const legal = {
     {
       h: { ja: "ソフトウェアの提供について", en: "About the software we provide" },
       p: {
-        ja: "当社のソフトウェアは、音響測定と教育のための道具です。測定値の解釈および研究上・教育上の判断は、利用者の責任において行われるものとします。医療・臨床・診断の用途を想定しておらず、それらの目的に適することを表明するものではありません。当社は、ソフトウェアが利用者の特定の目的に適合することを保証しません。",
+        ja: "当研究所のソフトウェアは、音響測定と教育のための道具です。測定値の解釈および研究上・教育上の判断は、利用者の責任において行われるものとします。医療・臨床・診断の用途を想定しておらず、それらの目的に適することを表明するものではありません。当研究所は、ソフトウェアが利用者の特定の目的に適合することを保証しません。",
         en: "Our software is a tool for acoustic measurement and teaching. Interpreting the measurements, and any research or teaching decision that follows, rests with the user. It is not intended for medical, clinical or diagnostic use, and we make no representation that it is fit for such purposes. We do not warrant that the software suits any particular purpose you may have.",
       },
     },
     {
       h: { ja: "責任の範囲", en: "Extent of our liability" },
       p: {
-        ja: "当社は、ソフトウェアおよび本サイトの利用によって生じた損害について、当社に故意または過失がある場合を除き、責任を負いません。当社に責任がある場合であっても、消費者契約に該当するときは、法令の定めに従って責任を負います（本項は、消費者契約法その他の法令により当社が負うべき責任を制限するものではありません）。",
+        ja: "当研究所は、ソフトウェアおよび本サイトの利用によって生じた損害について、当研究所に故意または過失がある場合を除き、責任を負いません。当研究所に責任がある場合であっても、消費者契約に該当するときは、法令の定めに従って責任を負います（本項は、消費者契約法その他の法令により当研究所が負うべき責任を制限するものではありません）。",
         en: "We are not liable for loss arising from use of our software or this site, except where we have acted intentionally or negligently. Where we are liable and the arrangement is a consumer contract, our liability follows what the law provides. Nothing in this section limits liability that the Consumer Contract Act or other legislation places on us.",
       },
     },
     {
       h: { ja: "外部サイトへのリンク", en: "Links to other sites" },
       p: {
-        ja: "本サイトから外部のサイトへのリンクについて、当社はその内容および運営に責任を負いません。",
+        ja: "本サイトから外部のサイトへのリンクについて、当研究所はその内容および運営に責任を負いません。",
         en: "We are not responsible for the content or operation of sites this site links to.",
       },
     },
     {
       h: { ja: "知的財産", en: "Intellectual property" },
       p: {
-        ja: "本サイトの文章・図版の著作権は当社に帰属します。研究目的での引用は出典を示してご自由にどうぞ。「Praat」は本来の開発者（アムステルダム大学 Paul Boersma・David Weenink）による同名ソフトウェアを指し、当社の Praat JA は同ソフトウェアの非公式な日本語フロントエンドです。公式プロジェクトとの関係はありません。",
-        en: "Text and figures on this site are our copyright. Quotation for research purposes is welcome with attribution. “Praat” refers to the software of that name by its original authors (Paul Boersma and David Weenink, University of Amsterdam); our Praat JA is an unofficial Japanese front end and has no affiliation with the official project.",
+        ja: "本サイトの文章・図版の著作権は石原　健に帰属します。研究目的での引用は出典を示してご自由にどうぞ。「Praat」は本来の開発者（アムステルダム大学 Paul Boersma・David Weenink）による同名ソフトウェアを指し、当研究所の Praat JA は同ソフトウェアの非公式な日本語フロントエンドです。公式プロジェクトとの関係はありません。",
+        en: "Copyright in the text and figures on this site belongs to Takeshi Ishihara. Quotation for research purposes is welcome with attribution. “Praat” refers to the software of that name by its original authors (Paul Boersma and David Weenink, University of Amsterdam); our Praat JA is an unofficial Japanese front end and has no affiliation with the official project.",
       },
     },
     {
       h: { ja: "準拠法・裁判管轄", en: "Governing law and jurisdiction" },
       p: {
-        ja: "本サイトの利用および当社との取引に関しては日本法を準拠法とします。紛争が生じた場合の第一審の専属的合意管轄裁判所は、東京地方裁判所とします。ただし、消費者契約に該当する場合の管轄は、法令の定めるところによります。",
+        ja: "本サイトの利用および当研究所との取引に関しては日本法を準拠法とします。紛争が生じた場合の第一審の専属的合意管轄裁判所は、東京地方裁判所とします。ただし、消費者契約に該当する場合の管轄は、法令の定めるところによります。",
         en: "Japanese law governs use of this site and dealings with us. The Tokyo District Court has exclusive jurisdiction at first instance over any dispute. Where the arrangement is a consumer contract, jurisdiction follows what the law provides.",
       },
     },
@@ -564,21 +560,21 @@ export const legal = {
     {
       h: { ja: "個人情報取扱事業者", en: "The business handling your information" },
       p: {
-        ja: "合同会社語音（代表社員 石原 健、〒170-0012 東京都豊島区上池袋4-10-8-709）が、本サイトおよび当社アプリケーションで取得する個人情報を取り扱います。",
-        en: "Go-on LLC (representative: Takeshi Ishihara; 4-10-8-709 Kamiikebukuro, Toshima-ku, Tokyo 170-0012, Japan) is responsible for the personal information collected through this site and our applications.",
+        ja: "石原　健（個人事業主・屋号 語音研究所）が、本サイトおよび当研究所アプリケーションで取得する個人情報を取り扱います。所在地は、ご請求をいただいた場合に遅滞なく開示いたします。",
+        en: "Takeshi Ishihara, a sole proprietor trading as Go-on Research Institute, is responsible for the personal information collected through this site and our applications. The business address is disclosed without delay upon request.",
       },
     },
     {
       h: { ja: "取得する情報と利用目的", en: "What we collect and why" },
       p: {
-        ja: "当社は、お問い合わせフォームからご入力いただいたお名前・メールアドレス・お問い合わせ内容を取得します。これらは、お問い合わせへの回答および必要な連絡の目的にのみ利用します。",
+        ja: "当研究所は、お問い合わせフォームからご入力いただいたお名前・メールアドレス・お問い合わせ内容を取得します。これらは、お問い合わせへの回答および必要な連絡の目的にのみ利用します。",
         en: "We collect the name, email address and message you enter in the contact form. We use them only to answer your enquiry and for any correspondence it requires.",
       },
     },
     {
       h: { ja: "アプリケーションで扱う情報", en: "Information handled by our software" },
       p: {
-        ja: "当社の音声分析アプリケーションは、録音した音声およびその解析結果を端末内で処理し、当社サーバーへ送信しません。本サイト上のツールについても、入力値・読み込んだ音声ファイル・測定結果はブラウザ内で処理され、送信されません。各アプリが取り扱う情報の詳細は、配信プラットフォーム上のプライバシー表示およびサポートページをご確認ください。",
+        ja: "当研究所の音声分析アプリケーションは、録音した音声およびその解析結果を端末内で処理し、当研究所サーバーへ送信しません。本サイト上のツールについても、入力値・読み込んだ音声ファイル・測定結果はブラウザ内で処理され、送信されません。各アプリが取り扱う情報の詳細は、配信プラットフォーム上のプライバシー表示およびサポートページをご確認ください。",
         en: "Our speech analysis applications process recorded audio and its analysis on the device; nothing is sent to our servers. In the tools on this site, the values you enter, the audio you load and the results are processed in the browser and are not transmitted. For details per application, see the privacy disclosure on the distribution platform and our support page.",
       },
     },
@@ -592,15 +588,15 @@ export const legal = {
     {
       h: { ja: "業務の委託と外国への移転", en: "Processors and transfers outside Japan" },
       p: {
-        ja: "お問い合わせフォームの送信・保管は、アメリカ合衆国の事業者 Formspree, Inc. に委託しています。そのため、フォームにご入力いただいた情報は同国のサーバーで取り扱われます。同国の個人情報保護制度は日本と異なり、当社は委託先との契約および同社の公表する安全管理措置により保護を図っています。これ以外に、本サイトの閲覧によって外部の事業者へ情報が送信されることはありません。Webフォントを含め、表示に必要なファイルはすべて当社のサイトから配信しています。フォームの利用を望まれない場合は、お電話でご連絡いただけます（この場合、入力内容が委託先を経由することはありません）。",
-        en: "Delivery and storage of the contact form is entrusted to Formspree, Inc. in the United States, so what you enter in the form is handled on servers in that country, whose data protection regime differs from Japan's; we rely on our agreement with the processor and on the safeguards that company publishes. Apart from this, browsing the site sends nothing to any external party: everything needed to render a page, web fonts included, is served from our own site. If you would rather not use the form, you are welcome to telephone us instead; nothing you write then passes through the processor.",
+        ja: "お問い合わせフォームの送信・保管は、アメリカ合衆国の事業者 Formspree, Inc. に委託しています。そのため、フォームにご入力いただいた情報は同国のサーバーで取り扱われます。同国の個人情報保護制度は日本と異なり、当研究所は委託先との契約および同社の公表する安全管理措置により保護を図っています。これ以外に、本サイトの閲覧によって外部の事業者へ情報が送信されることはありません。Webフォントを含め、表示に必要なファイルはすべて当研究所のサイトから配信しています。フォームの利用を望まれない場合は、メール（info@goonresearch.jp）でご連絡いただけます（この場合、入力内容が委託先を経由することはありません）。",
+        en: "Delivery and storage of the contact form is entrusted to Formspree, Inc. in the United States, so what you enter in the form is handled on servers in that country, whose data protection regime differs from Japan's; we rely on our agreement with the processor and on the safeguards that company publishes. Apart from this, browsing the site sends nothing to any external party: everything needed to render a page, web fonts included, is served from our own site. If you would rather not use the form, you are welcome to email us instead (info@goonresearch.jp); nothing you write then passes through the processor.",
       },
     },
     {
       h: { ja: "安全管理措置", en: "Security measures" },
       p: {
-        ja: "取り扱う個人情報の量と範囲を、お問い合わせ対応に必要な限度にとどめています。取得した情報にアクセスできるのは代表社員のみで、通信は暗号化された経路（HTTPS）で行います。委託先を利用する場合は、その所在国の制度を把握したうえで、必要かつ適切な監督を行います。",
-        en: "We keep the volume and range of personal information to what answering your enquiry requires. Only the representative has access to it, and communication uses encrypted channels (HTTPS). Where a processor is used, we take account of the legal regime of the country it operates in and supervise it accordingly.",
+        ja: "取り扱う個人情報の量と範囲を、お問い合わせ対応に必要な限度にとどめています。取得した情報にアクセスできるのは運営者本人のみで、通信は暗号化された経路（HTTPS）で行います。委託先を利用する場合は、その所在国の制度を把握したうえで、必要かつ適切な監督を行います。",
+        en: "We keep the volume and range of personal information to what answering your enquiry requires. Only the operator has access to it, and communication uses encrypted channels (HTTPS). Where a processor is used, we take account of the legal regime of the country it operates in and supervise it accordingly.",
       },
     },
     {
@@ -616,15 +612,15 @@ export const legal = {
         en: "Retention, and requests for disclosure, correction or suspension",
       },
       p: {
-        ja: "取得した個人情報は、利用目的の達成に必要な期間に限り保管し、不要となった時点で削除します。保有個人データについて、利用目的の通知、開示、訂正・追加・削除、利用停止・消去、第三者提供の停止をご請求いただけます。お問い合わせフォーム、メール（info@goonresearch.jp）、またはお電話でお申し出ください。ご本人であることを確認のうえ、法令に従って遅滞なく対応します。手数料はいただきません。",
-        en: "We keep personal information only as long as the stated purpose requires and delete it once it is no longer needed. You may request notification of the purpose of use, disclosure, correction, addition or deletion, suspension of use or erasure, and suspension of provision to third parties. Ask through the contact form, by email (info@goonresearch.jp), or by telephone. Once we have confirmed your identity we respond without undue delay, in accordance with the law. We charge no fee.",
+        ja: "取得した個人情報は、利用目的の達成に必要な期間に限り保管し、不要となった時点で削除します。保有個人データについて、利用目的の通知、開示、訂正・追加・削除、利用停止・消去、第三者提供の停止をご請求いただけます。お問い合わせフォーム、またはメール（info@goonresearch.jp）でお申し出ください。ご本人であることを確認のうえ、法令に従って遅滞なく対応します。手数料はいただきません。",
+        en: "We keep personal information only as long as the stated purpose requires and delete it once it is no longer needed. You may request notification of the purpose of use, disclosure, correction, addition or deletion, suspension of use or erasure, and suspension of provision to third parties. Ask through the contact form or by email (info@goonresearch.jp). Once we have confirmed your identity we respond without undue delay, in accordance with the law. We charge no fee.",
       },
     },
     {
       h: { ja: "苦情の申出先", en: "Complaints" },
       p: {
-        ja: "個人情報の取り扱いに関する苦情・ご相談は、本サイトのお問い合わせフォーム、メール（info@goonresearch.jp）、またはお電話でお受けします。当社の対応にご納得いただけない場合は、個人情報保護委員会（www.ppc.go.jp）へ申し出ることができます。",
-        en: "Complaints and questions about how we handle personal information are received through the contact form, by email (info@goonresearch.jp), or by telephone. If you are not satisfied with our response, you may raise the matter with Japan's Personal Information Protection Commission (www.ppc.go.jp).",
+        ja: "個人情報の取り扱いに関する苦情・ご相談は、本サイトのお問い合わせフォーム、またはメール（info@goonresearch.jp）でお受けします。当研究所の対応にご納得いただけない場合は、個人情報保護委員会（www.ppc.go.jp）へ申し出ることができます。",
+        en: "Complaints and questions about how we handle personal information are received through the contact form or by email (info@goonresearch.jp). If you are not satisfied with our response, you may raise the matter with Japan's Personal Information Protection Commission (www.ppc.go.jp).",
       },
     },
     {
@@ -695,8 +691,8 @@ export const form = {
       needsRepro: false,
     },
     {
-      ja: "共同研究・受託のご相談",
-      en: "Research collaboration or commissioned work",
+      ja: "共同研究のご相談",
+      en: "Research collaboration",
       needsProduct: false,
       needsRepro: false,
     },
@@ -770,7 +766,7 @@ export const speechlab = {
   dataHeading: { ja: "データの取り扱い", en: "How your data is handled" },
   data: [
     {
-      ja: "録音した音声とその解析結果は、すべて iPad の中で処理されます。当社のサーバーへ送信することはありません。アカウント登録もありません。",
+      ja: "録音した音声とその解析結果は、すべて iPad の中で処理されます。当研究所のサーバーへ送信することはありません。アカウント登録もありません。",
       en: "Recorded audio and its analysis are processed entirely on your iPad. Nothing is sent to our servers, and there is no account to create.",
     },
     {
@@ -874,7 +870,7 @@ export const gotanKo = {
   data: [
     { ja: "氏名・メールアドレス・電話番号・住所といった、個人を特定できる情報は収集しません。アカウント登録もありません。", en: "The app collects no information that identifies you — no name, email address, telephone number or postal address — and there is no account to create." },
     { ja: "広告や解析のための第三者SDKは組み込んでいません。行動履歴を外部へ送信することもありません。", en: "No third-party advertising or analytics SDK is included, and no record of what you do is sent anywhere." },
-    { ja: "学習の記録は端末内に保存されます。iCloud 同期を有効にした場合、記録はお使いの Apple Account の iCloud に保存されます。当社のサーバーへは送信されません。", en: "Your study record is stored on the device. With iCloud sync enabled it is stored in the iCloud of your own Apple Account. It is never sent to our servers." },
+    { ja: "学習の記録は端末内に保存されます。iCloud 同期を有効にした場合、記録はお使いの Apple Account の iCloud に保存されます。当研究所のサーバーへは送信されません。", en: "Your study record is stored on the device. With iCloud sync enabled it is stored in the iCloud of your own Apple Account. It is never sent to our servers." },
   ],
   faqHeading: { ja: "よくあるご質問", en: "Frequently asked questions" },
   faq: [
@@ -932,7 +928,7 @@ export const hanbun = {
   dataHeading: { ja: "データの取り扱い", en: "How your data is handled" },
   data: [
     { ja: "個人を特定できる情報は収集しません。アカウント登録もありません。", en: "The app collects no information that identifies you, and there is no account to create." },
-    { ja: "学習の記録は端末内にのみ保存されます。当社のサーバーへ送信することはありません。", en: "Your study record is stored only on the device. Nothing is sent to our servers." },
+    { ja: "学習の記録は端末内にのみ保存されます。当研究所のサーバーへ送信することはありません。", en: "Your study record is stored only on the device. Nothing is sent to our servers." },
     { ja: "広告や解析のための第三者SDKは組み込んでいません。読み上げは端末の音声合成を使うため、音声のために通信することもありません。", en: "No third-party advertising or analytics SDK is included. Read-aloud uses the device's own speech synthesis, so no network request is made for audio." },
   ],
   faqHeading: { ja: "よくあるご質問", en: "Frequently asked questions" },
@@ -991,7 +987,7 @@ export const osaatEn = {
   dataHeading: { ja: "データの取り扱い", en: "How your data is handled" },
   data: [
     { ja: "個人を特定できる情報は収集しません。アカウント登録もありません。", en: "The app collects no information that identifies you, and there is no account to create." },
-    { ja: "学習の記録は端末内にのみ保存されます。当社のサーバーへ送信することはありません。", en: "Your study record is stored only on the device. Nothing is sent to our servers." },
+    { ja: "学習の記録は端末内にのみ保存されます。当研究所のサーバーへ送信することはありません。", en: "Your study record is stored only on the device. Nothing is sent to our servers." },
     { ja: "広告や解析のための第三者SDKは組み込んでいません。読み上げは端末の音声合成を使うため、音声のために通信することもありません。", en: "No third-party advertising or analytics SDK is included. Read-aloud uses the device's own speech synthesis, so no network request is made for audio." },
   ],
   faqHeading: { ja: "よくあるご質問", en: "Frequently asked questions" },

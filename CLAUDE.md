@@ -4,7 +4,7 @@
 
 ## プロジェクト概要
 
-合同会社語音（Go-on LLC）の公式Webサイト。静的ページを主体とし、音声学のインタラクティブ部品だけを React の island として埋め込む。将来はバックエンド（`api.goonresearch.jp` の別サーバ）を `fetch()` で呼ぶ構成に拡張する。
+語音研究所（Go-on Research Institute）の公式サイト。運営は石原　健の個人事業（屋号：語音研究所）。静的ページを主体とし、音声学のインタラクティブ部品だけを React の island として埋め込む。将来はバックエンド（`api.goonresearch.jp` の別サーバ）を `fetch()` で呼ぶ構成に拡張する。
 
 ## 技術スタック（バージョンは package-lock.json で固定）
 
@@ -38,7 +38,7 @@
 
 - 色：`ink #16181d` / `paper #fbfbf8` / `teal #0e7c6b` / `teal-700 #0a5d50` / `amber #d98a2b`（差し色は控えめに）/ `line #e6e5df` / `muted #6a6e76`
 - フォント：display=Newsreader、body=Noto Sans JP、**ipa=Gentium Plus（音声表記の署名フォント。`.ipa` クラス）**、mono=system
-- 署名要素：社名「語音」＝"speech sound" を音声表記 `/ɡo.oɴ/` で見せる。派手な装飾は増やさない。
+- 署名要素：名称「語音」＝"speech sound" を音声表記 `/ɡo.oɴ/` で見せる。派手な装飾は増やさない。
 
 ## ディレクトリ
 
@@ -99,7 +99,8 @@ python3 scripts/build_og.py   # OGP画像を作り直す（macOSのシステム�
 
 ## 既存の実コンテンツ（勝手に変えない）
 
-- 会社概要：合同会社語音／〒170-0012 東京都豊島区上池袋4-10-8-709／電話 070-9481-0649／代表社員 石原 健
+- 運営者：石原　健（個人事業主・屋号 語音研究所）。**住所・電話番号はサイトに載せない**——特商法の表記で「請求があれば遅滞なく開示」と定めた経路（`/legal`）に一本化してあるので、about や JSON-LD へ書き戻さないこと。
+- **法人表記を復活させない**。合同会社語音は清算する。「合同会社」「LLC」など会社の種類を示す語は、会社でない者が名乗ると誤認を招くため使わない。一人称は「当研究所」。
 - お問い合わせ：`src/pages/contact.astro` は Formspree `https://formspree.io/f/mvgeylky` に POST
 - 特商法（簡易）・プライバシー（要約）は `src/pages/legal.astro`
 
