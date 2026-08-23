@@ -29,7 +29,7 @@ d = ImageDraw.Draw(img)
 d.rectangle([48, 48, W - 49, H - 49], outline=LINE, width=2)
 
 x = 104
-d.text((x, 96), "GO-ON LLC", font=label, fill=MUTED)
+d.text((x, 96), "GO-ON RESEARCH", font=label, fill=MUTED)
 d.text((x, 150), "語音", font=wordmark, fill=INK)
 d.text((x + 6, 382), "speech sound  ·  /ɡo.oɴ/", font=ipa, fill=MUTED)
 d.line([(x, 448), (W - 104, 448)], fill=LINE, width=2)

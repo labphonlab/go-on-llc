@@ -64,7 +64,7 @@ export const tools: Product[] = [
         en: "Praat itself is not bundled. It is fetched automatically from the official distribution on first launch, so an internet connection is required that one time. If the download fails, check your network and any security software.",
       },
       {
-        ja: "分析結果そのものに関する不具合は、まず公式版の Praat でも同じ結果になるかをご確認ください。公式版でも再現する場合、原因は Praat 本体側にあり、当社では対応できません。",
+        ja: "分析結果そのものに関する不具合は、まず公式版の Praat でも同じ結果になるかをご確認ください。公式版でも再現する場合、原因は Praat 本体側にあり、当研究所では対応できません。",
         en: "If the analysis results themselves look wrong, first check whether official Praat produces the same output. If it does, the cause lies in Praat itself and is outside what we can address.",
       },
       {
@@ -161,7 +161,7 @@ export const inDevelopment: Product[] = [
     platforms: { ja: "iPadOS 17.0 以降", en: "iPadOS 17.0 or later" },
     support: [
       {
-        ja: "音声の解析は端末内で完結し、録音した音声を当社サーバーへ送信しません。",
+        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
         en: "Analysis is completed on device; recorded audio is never sent to our servers.",
       },
     ],

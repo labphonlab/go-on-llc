@@ -8,10 +8,10 @@ import { about as copy } from "../../i18n/pages";
 export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 
+// 住所・電話はここには載せない。個人事業なので登記上の所在地がなく、
+// 開示は特商法の表記（/legal）で「請求があれば遅滞なく」と定めた経路に一本化する。
 const rows = [
   { k: copy.rows.company, v: copy.values.company },
-  { k: copy.rows.address, v: copy.values.address },
-  { k: copy.rows.phone, v: copy.values.phone },
   { k: copy.rows.email, v: copy.values.email, mailto: true },
   { k: copy.rows.representative, v: copy.values.representative },
   { k: copy.rows.business, v: copy.values.business },
@@ -19,8 +19,8 @@ const rows = [
 ];
 
 const description = {
-  ja: "合同会社語音（Go-on LLC）の会社概要。所在地は東京都豊島区上池袋4-10-8-709、代表社員 石原 健。音声・言語・教育・情報技術を軸に事業を行っています。",
-  en: "About Go-on LLC: registered at 4-10-8-709 Kamiikebukuro, Toshima-ku, Tokyo, represented by Takeshi Ishihara. We work across speech, language, education and technology.",
+  ja: "語音研究所（Go-on Research）について。運営者は石原　健。音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行っています。",
+  en: "About Go-on Research, run by Takeshi Ishihara. Work across speech, language, education and technology: research, teaching and the making of content.",
 };
 ---
 
