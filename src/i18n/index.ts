@@ -30,14 +30,14 @@ export const langFromPath = (pathname: string, base: string): Lang => {
 export const htmlLang: Record<Lang, string> = { ja: "ja", en: "en" };
 
 export const ui = {
-  siteName: { ja: "語音研究所", en: "Go-on Research" },
-  siteNameFull: { ja: "語音研究所", en: "Go-on Research (語音研究所)" },
+  siteName: { ja: "語音研究所", en: "Go-on Research Institute" },
+  siteNameFull: { ja: "語音研究所", en: "Go-on Research Institute (語音研究所)" },
   tagline: {
     ja: "音声・言語・教育を、研究と実践でつなぐ。",
     en: "Connecting speech, language and education through research and practice.",
   },
   skipToContent: { ja: "本文へスキップ", en: "Skip to content" },
-  homeAria: { ja: "語音研究所 ホーム", en: "Go-on Research home" },
+  homeAria: { ja: "語音研究所 ホーム", en: "Go-on Research Institute home" },
   mainNavAria: { ja: "メインナビゲーション", en: "Main navigation" },
   footerNavAria: { ja: "フッターナビゲーション", en: "Footer navigation" },
   langSwitchAria: { ja: "言語を切り替える", en: "Switch language" },

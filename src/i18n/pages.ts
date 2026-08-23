@@ -3,7 +3,7 @@ import type { L } from "./index";
 /** ページ本文の対訳。.astro 側はここから引くだけにして、記事を書く場所を1つにする。 */
 
 export const home = {
-  eyebrow: "go-on research",
+  eyebrow: "go-on research institute",
   reading: { ja: "ごおん", en: "go-on" },
   gloss: { ja: "speech sound", en: "speech sound" },
   lead: {
@@ -12,7 +12,7 @@ export const home = {
   },
   intro: {
     ja: "語音研究所は、音声・言語・教育・情報技術を軸に、研究・教育・コンテンツ制作を行っています。研究で得た知見をソフトウェアと教材のかたちにし、その土台となったデータと解析コードを公開しています。",
-    en: "Go-on Research works across speech, language, education and technology, combining research, teaching and the making of content. What is learned in research takes shape as software and teaching materials, and the data and analysis code underneath it are published.",
+    en: "Go-on Research Institute works across speech, language, education and technology, combining research, teaching and the making of content. What is learned in research takes shape as software and teaching materials, and the data and analysis code underneath it are published.",
   },
   ctaProducts: { ja: "プロダクトを見る", en: "See our software" },
   ctaServices: { ja: "事業内容", en: "What we do" },
@@ -351,7 +351,7 @@ export const about = {
     email: { ja: "メールアドレス", en: "Email" },
   },
   values: {
-    company: { ja: "語音研究所（Go-on Research）", en: "Go-on Research (語音研究所)" },
+    company: { ja: "語音研究所（Go-on Research Institute）", en: "Go-on Research Institute (語音研究所)" },
     representative: { ja: "石原　健", en: "Takeshi Ishihara" },
     business: {
       ja: "ソフトウェアの企画・制作・販売／学術出版物の発行／オンライン教育・研修／研究・調査・コンサルティング",
@@ -441,7 +441,7 @@ export const legal = {
   tokushoho: [
     {
       k: { ja: "販売事業者名", en: "Business name" },
-      v: { ja: "石原　健（屋号：語音研究所）", en: "Takeshi Ishihara (trading as Go-on Research)" },
+      v: { ja: "石原　健（屋号：語音研究所）", en: "Takeshi Ishihara (trading as Go-on Research Institute)" },
     },
     {
       k: { ja: "運営統括責任者", en: "Managing officer" },
@@ -576,7 +576,7 @@ export const legal = {
       h: { ja: "個人情報取扱事業者", en: "The business handling your information" },
       p: {
         ja: "石原　健（個人事業主・屋号 語音研究所）が、本サイトおよび当研究所アプリケーションで取得する個人情報を取り扱います。所在地は、ご請求をいただいた場合に遅滞なく開示いたします。",
-        en: "Takeshi Ishihara, a sole proprietor trading as Go-on Research, is responsible for the personal information collected through this site and our applications. The business address is disclosed without delay upon request.",
+        en: "Takeshi Ishihara, a sole proprietor trading as Go-on Research Institute, is responsible for the personal information collected through this site and our applications. The business address is disclosed without delay upon request.",
       },
     },
     {

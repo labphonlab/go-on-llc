@@ -1,6 +1,6 @@
 # goonresearch-web
 
-語音研究所（Go-on Research）のWebサイト。**Astro + React islands + Tailwind CSS v4** で構築し、**GitHub Pages**（GitHub Actions 自動デプロイ）で公開します。
+語音研究所（Go-on Research Institute）のWebサイト。**Astro + React islands + Tailwind CSS v4** で構築し、**GitHub Pages**（GitHub Actions 自動デプロイ）で公開します。
 
 **日本語（`/`）と英語（`/en/`）の2言語**で配信します。ページは `src/pages/[...lang]/` の1ファイルが
 両言語を生成するため、テンプレートは複製しません。文言は `src/i18n/` と `src/data/catalog.ts` に
