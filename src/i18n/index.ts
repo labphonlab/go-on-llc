@@ -59,7 +59,8 @@ export const ui = {
     columns: {
       products: { ja: "プロダクト", en: "Software" },
       research: { ja: "研究", en: "Research" },
-      company: { ja: "会社", en: "Company" },
+      // 法人の名残。個人事業なので「会社」とは名乗らない（2026-08-24 解散）。
+      company: { ja: "運営", en: "About" },
     },
     legalTokusho: {
       ja: "特定商取引法に基づく表記",
