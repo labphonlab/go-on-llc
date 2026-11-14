@@ -11,7 +11,8 @@ interface Copy {
   eyebrow: string;
   title: L;
   lead: L;
-  devNotice: L;
+  /** 未配布の製品だけに付ける。配布中の製品では省く。 */
+  devNotice?: L;
   specsHeading: L;
   specs: readonly { k: L; v: L }[];
   featuresHeading: L;
@@ -42,11 +43,13 @@ const bullet = (items: readonly L[]) => items;
   title={t(copy.title, lang)}
   lead={t(copy.lead, lang)}
 >
-  <p
-    class="mt-4 max-w-2xl border-l-2 border-amber pl-3 text-sm leading-relaxed text-muted"
-  >
-    {t(copy.devNotice, lang)}
-  </p>
+  {
+    copy.devNotice && (
+      <p class="mt-4 max-w-2xl border-l-2 border-amber pl-3 text-sm leading-relaxed text-muted">
+        {t(copy.devNotice, lang)}
+      </p>
+    )
+  }
 </PageHeader>
 
 <section class="container-prose pb-16">

@@ -147,18 +147,20 @@ export const inDevelopment: Product[] = [
   {
     id: "speechlab",
     supportPath: "/speechlab",
-    name: { ja: "SpeechLab", en: "SpeechLab" },
-    kind: { ja: "iPad アプリ", en: "iPad app" },
+    // 表示名は Sp4Ev Lab（旧称 SpeechLab）。id とパスは旧称のまま。
+    // App Store で公開した日に `tools` へ移し、status を "released" にする。
+    name: { ja: "Sp4Ev Lab", en: "Sp4Ev Lab" },
+    kind: { ja: "iPad・iPhone アプリ", en: "iPad and iPhone app" },
     status: "development",
     summary: {
       ja: "学生・語学教師のための音声分析アプリ。",
       en: "A speech analysis app for students and language teachers.",
     },
     detail: {
-      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、区間ラベリングを iPad 上で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
-      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, and interval labelling, all on the iPad. Analysis runs entirely on device; no audio leaves it.",
+      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、F0・フォルマント、IPA キーボードでの区間ラベリングを iPad と iPhone で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
+      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, F0 and formants, and interval labelling with an IPA keyboard, all on iPad and iPhone. Analysis runs entirely on device; no audio leaves it.",
     },
-    platforms: { ja: "iPadOS 17.0 以降", en: "iPadOS 17.0 or later" },
+    platforms: { ja: "iPadOS 17.0 / iOS 17.0 以降", en: "iPadOS 17.0 / iOS 17.0 or later" },
     support: [
       {
         ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
