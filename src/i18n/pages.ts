@@ -20,8 +20,8 @@ export const home = {
   productsHeading: { ja: "プロダクト", en: "Software" },
   productsAll: { ja: "すべて見る", en: "See all" },
   productsNote: {
-    ja: "いずれもサイトからの一般配布は行っていません。ご利用のご希望はお問い合わせください。このほかに開発中のものがあり、プロダクトのページにその旨を明記して掲載しています。",
-    en: "None of these are distributed publicly from this site — please get in touch if you would like to use one. Others are still in development; they are listed on the software page and marked as such.",
+    ja: "iPad・iPhone アプリは App Store で配信しています。そのほかのツールはサイトからの一般配布を行っていないため、ご利用のご希望はお問い合わせください。このほかに開発中のものがあり、プロダクトのページにその旨を明記して掲載しています。",
+    en: "The iPad and iPhone apps are on the App Store. The other tools are not distributed publicly from this site — please get in touch if you would like to use one. Others are still in development; they are listed on the software page and marked as such.",
   },
   servicesHeading: { ja: "活動", en: "What happens here" },
   services: [
@@ -71,8 +71,8 @@ export const products = {
   eyebrow: "products",
   title: { ja: "プロダクト", en: "Software" },
   lead: {
-    ja: "音声を扱うソフトウェアを自社で開発しています。研究・教育の現場で必要になった道具を、そのつどつくってきたものです。いずれもサイトからの一般配布は行っていません。ご利用をご希望の場合はお問い合わせください。開発中のものは、その旨を明記して分けて掲載しています。",
-    en: "We develop our own software for working with speech — tools built as they became necessary in research and teaching. None of them are distributed publicly from this site; please get in touch if you would like to use one. Anything still in development is listed separately and marked as such.",
+    ja: "音声を扱うソフトウェアを自社で開発しています。研究・教育の現場で必要になった道具を、そのつどつくってきたものです。iPad・iPhone アプリは App Store で配信しています。そのほかのツールはサイトからの一般配布を行っていないため、ご利用をご希望の場合はお問い合わせください。開発中のものは、その旨を明記して分けて掲載しています。",
+    en: "We develop our own software for working with speech — tools built as they became necessary in research and teaching. The iPad and iPhone apps are on the App Store; the other tools are not distributed publicly from this site, so please get in touch if you would like to use one. Anything still in development is listed separately and marked as such.",
   },
   releasedHeading: {
     ja: "できあがっているもの",
@@ -93,8 +93,8 @@ export const products = {
   },
   accessHeading: { ja: "ご利用について", en: "Access" },
   accessBody: {
-    ja: "いずれのソフトウェアもサイトからの一般配布は行っていません。授業・研究でのご利用、機関での導入、仕様に合わせた調整のご相談は、対象のソフトウェア名を添えてお問い合わせください。動作環境や制約についてのご質問にもお答えします。",
-    en: "None of this software is distributed publicly from this site. For classroom or research use, institutional deployment, or adjustments to fit your requirements, write to us naming the software you have in mind. We are also happy to answer questions about requirements and limitations.",
+    ja: "iPad・iPhone アプリは App Store から入手できます。そのほかのソフトウェアはサイトからの一般配布を行っていません。授業・研究でのご利用、機関での導入、仕様に合わせた調整のご相談は、対象のソフトウェア名を添えてお問い合わせください。動作環境や制約についてのご質問にもお答えします。",
+    en: "The iPad and iPhone apps are available on the App Store; the rest of the software is not distributed publicly from this site. For classroom or research use, institutional deployment, or adjustments to fit your requirements, write to us naming the software you have in mind. We are also happy to answer questions about requirements and limitations.",
   },
 } as const;
 
@@ -292,8 +292,8 @@ export const support = {
         en: "May I use this in teaching or research?",
       },
       a: {
-        ja: "授業・研究でのご利用を歓迎します。ソフトウェアはサイトからの一般配布を行っていないため、ご希望の対象と用途を添えてお問い合わせください。機関での導入、学内配布、仕様に合わせた調整もご相談いただけます。",
-        en: "We welcome it. Since the software is not distributed publicly from this site, write to us naming what you want and how you intend to use it. Institutional deployment, distribution within a school, and adjustments to fit your requirements are all open to discussion.",
+        ja: "授業・研究でのご利用を歓迎します。App Store で配信しているアプリのほかは、サイトからの一般配布を行っていないため、ご希望の対象と用途を添えてお問い合わせください。機関での導入、学内配布、仕様に合わせた調整もご相談いただけます。",
+        en: "We welcome it. Apart from the apps on the App Store, the software is not distributed publicly from this site, so write to us naming what you want and how you intend to use it. Institutional deployment, distribution within a school, and adjustments to fit your requirements are all open to discussion.",
       },
     },
     {

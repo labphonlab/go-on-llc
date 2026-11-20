@@ -134,6 +134,62 @@ export const tools: Product[] = [
       },
     ],
   },
+  {
+    id: "speechlab",
+    supportPath: "/speechlab",
+    // 表示名は Sp4Ev Lab（旧称 SpeechLab）。id とパスは旧称のまま。
+    // 2026-11-17 に App Store で公開（無料＋Pro ¥1,500）。
+    name: { ja: "Sp4Ev Lab", en: "Sp4Ev Lab" },
+    kind: { ja: "iPad・iPhone アプリ", en: "iPad and iPhone app" },
+    status: "released",
+    summary: {
+      ja: "学生・語学教師のための音声分析アプリ。",
+      en: "A speech analysis app for students and language teachers.",
+    },
+    detail: {
+      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、F0・フォルマント、IPA キーボードでの区間ラベリングを iPad と iPhone で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
+      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, F0 and formants, and interval labelling with an IPA keyboard, all on iPad and iPhone. Analysis runs entirely on device; no audio leaves it.",
+    },
+    platforms: {
+      ja: "iPadOS 17.0 / iOS 17.0 以降（App Store で配信中。基本機能は無料、Pro は買い切り ¥1,500）",
+      en: "iPadOS 17.0 / iOS 17.0 or later (on the App Store; core features free, Pro a one-time purchase)",
+    },
+    support: [
+      {
+        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
+        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
+      },
+    ],
+  },
+  {
+    id: "speechscope",
+    // 2026-11-16 に App Store で公開（¥3,000、導入価格 ¥2,000）。サポートURLはサイトのトップ。
+    name: { ja: "SpeechScope 実験音声学", en: "SpeechScope" },
+    kind: { ja: "iPad アプリ", en: "iPad app" },
+    status: "released",
+    summary: {
+      ja: "実験音声学を、実際に測りながら学ぶための教材アプリ。",
+      en: "A courseware app for learning experimental phonetics by measuring real speech.",
+    },
+    detail: {
+      ja: "19 のモジュールと 34 の実習・33 の解説で、録音・スペクトログラム・F0・フォルマント・声質の指標などを、手を動かしながら学べます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
+      en: "Nineteen modules with 34 exercises and 33 explanations take you through recording, spectrograms, F0, formants and voice-quality measures by doing them yourself. Analysis runs entirely on device; no audio leaves it.",
+    },
+    platforms: {
+      ja: "iPadOS 17.0 以降（App Store で配信中。買い切り、アプリ内課金なし）",
+      en: "iPadOS 17.0 or later (on the App Store; one-time purchase, no in-app purchases)",
+    },
+    support: [
+      {
+        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
+        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
+      },
+      {
+        ja: "声質の指標は教育目的の測定です。医療機器ではなく、診断には使えません。",
+        en: "Voice-quality measures are for teaching. This is not a medical device and cannot be used for diagnosis.",
+      },
+    ],
+  },
 ];
 
 /**
@@ -144,30 +200,6 @@ export const tools: Product[] = [
  * 実際に配布できるようになった時点で `tools` へ移す。
  */
 export const inDevelopment: Product[] = [
-  {
-    id: "speechlab",
-    supportPath: "/speechlab",
-    // 表示名は Sp4Ev Lab（旧称 SpeechLab）。id とパスは旧称のまま。
-    // App Store で公開した日に `tools` へ移し、status を "released" にする。
-    name: { ja: "Sp4Ev Lab", en: "Sp4Ev Lab" },
-    kind: { ja: "iPad・iPhone アプリ", en: "iPad and iPhone app" },
-    status: "development",
-    summary: {
-      ja: "学生・語学教師のための音声分析アプリ。",
-      en: "A speech analysis app for students and language teachers.",
-    },
-    detail: {
-      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、F0・フォルマント、IPA キーボードでの区間ラベリングを iPad と iPhone で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
-      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, F0 and formants, and interval labelling with an IPA keyboard, all on iPad and iPhone. Analysis runs entirely on device; no audio leaves it.",
-    },
-    platforms: { ja: "iPadOS 17.0 / iOS 17.0 以降", en: "iPadOS 17.0 / iOS 17.0 or later" },
-    support: [
-      {
-        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
-        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
-      },
-    ],
-  },
   {
     id: "gotan",
     name: { ja: "語単（英語版）", en: "Gotan (English)" },
