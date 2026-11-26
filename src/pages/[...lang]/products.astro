@@ -10,8 +10,8 @@ export const getStaticPaths = localePaths;
 const { lang } = Astro.props as { lang: Lang };
 
 const description = {
-  ja: "語音研究所が開発しているソフトウェア。Praat JA（Praatの日本語GUI）、母音フォルマントチャート、音声知覚の識別課題アプリ。",
-  en: "Software developed by Go-on Research Institute: Praat JA (a Japanese GUI for Praat), the Vowel Formant Chart, and the Speech Identification Task.",
+  ja: "言叢出版が開発しているソフトウェア。App Store で配信中の Sp4Ev Lab と SpeechScope、Praat JA、母音フォルマントチャート、音声知覚の識別課題アプリ。",
+  en: "Software developed by 言叢出版: Sp4Ev Lab and SpeechScope on the App Store, Praat JA (a Japanese GUI for Praat), the Vowel Formant Chart, and the Speech Identification Task.",
 };
 ---
 
@@ -45,6 +45,29 @@ const description = {
               </span>{" "}
               {t(p.platforms, lang)}
             </p>
+            {(p.appStoreUrl || p.supportPath) && (
+              <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                {p.appStoreUrl && (
+                  <a
+                    href={p.appStoreUrl}
+                    rel="noopener"
+                    class="font-medium text-ink no-underline underline-offset-[7px] hover:underline"
+                  >
+                    {lang === "ja" ? "App Store で見る" : "View on the App Store"}{" "}
+                    <span aria-hidden="true">→</span>
+                  </a>
+                )}
+                {p.supportPath && (
+                  <a
+                    href={u(p.supportPath, lang)}
+                    class="text-muted no-underline underline-offset-[7px] hover:text-ink hover:underline"
+                  >
+                    {lang === "ja" ? "サポート" : "Support"}{" "}
+                    <span aria-hidden="true">→</span>
+                  </a>
+                )}
+              </p>
+            )}
             {p.note && (
               <p class="mt-4 max-w-3xl border-l-2 border-amber pl-3 text-xs leading-relaxed text-muted">
                 {t(p.note, lang)}

@@ -1,6 +1,6 @@
 # goonresearch-web
 
-語音研究所（Go-on Research Institute）のWebサイト。**Astro + React islands + Tailwind CSS v4** で構築し、**GitHub Pages**（GitHub Actions 自動デプロイ）で公開します。
+言叢出版（石原　健の屋号）のWebサイト。**Astro + React islands + Tailwind CSS v4** で構築し、**GitHub Pages**（GitHub Actions 自動デプロイ）で公開します。
 
 **日本語（`/`）と英語（`/en/`）の2言語**で配信します。ページは `src/pages/[...lang]/` の1ファイルが
 両言語を生成するため、テンプレートは複製しません。文言は `src/i18n/` と `src/data/catalog.ts` に
@@ -99,7 +99,7 @@ LIVE_URL=https://labphonlab.github.io/go-on-llc/ node scripts/health-check.mjs
 
 プロダクト一覧・公開データの一覧は `src/data/catalog.ts` に集約しています。ホーム・プロダクト・ツール・サポートの
 各ページはこのファイルを読むので、状態が変わったときはここだけを直します。`status` は `released`（今すぐ入手できる）
-と `development`（未公開）の2値です。App Store で公開されたら `status` を `released` にし、ストアURLを `links` に足します。
+と `development`（未公開）の2値です。App Store で公開されたら `status` を `released` にし、ストアURLを `appStoreUrl` に足します。
 
 ## React island の使い方
 

@@ -28,15 +28,76 @@ export type Product = {
   support?: L[];
   /** 専用サポートページがある場合のパス（App Store のサポートURLに使うもの）。 */
   supportPath?: string;
+  /** App Store の配信ページ。公開済みのアプリだけ持つ。 */
+  appStoreUrl?: string;
 };
 
 /**
- * 自社で開発したソフトウェア・ツール。
+ * 自社で開発したソフトウェア・ツール。App Store で配信中のアプリ（Sp4Ev Lab・SpeechScope）を先頭に置く。
  *
- * **サイトからは配布しない。** 内容の紹介にとどめ、利用のご希望は問い合わせで
- * 受ける方針のため、入手先へのリンクは持たせていない。
+ * App Store アプリ以外は**サイトからは配布しない。** 内容の紹介にとどめ、利用のご希望は
+ * 問い合わせで受ける方針のため、入手先へのリンクは持たせていない。
  */
 export const tools: Product[] = [
+  {
+    id: "speechlab",
+    supportPath: "/speechlab",
+    // 表示名は Sp4Ev Lab（旧称 SpeechLab）。id とパスは旧称のまま。
+    // 2026-11-17 に App Store で公開（無料＋Pro ¥1,500）。App Store id 6805709180。
+    appStoreUrl: "https://apps.apple.com/jp/app/id6805709180",
+    name: { ja: "Sp4Ev Lab", en: "Sp4Ev Lab" },
+    kind: { ja: "iPad・iPhone アプリ", en: "iPad and iPhone app" },
+    status: "released",
+    summary: {
+      ja: "学生・語学教師のための音声分析アプリ。",
+      en: "A speech analysis app for students and language teachers.",
+    },
+    detail: {
+      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、F0・フォルマント、IPA キーボードでの区間ラベリングを iPad と iPhone で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
+      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, F0 and formants, and interval labelling with an IPA keyboard, all on iPad and iPhone. Analysis runs entirely on device; no audio leaves it.",
+    },
+    platforms: {
+      ja: "iPadOS 17.0 / iOS 17.0 以降（App Store で配信中。基本機能は無料、Pro のアンロックは買い切り ¥1,500）",
+      en: "iPadOS 17.0 / iOS 17.0 or later (on the App Store; free to use, with a one-time Pro unlock at ¥1,500)",
+    },
+    support: [
+      {
+        ja: "音声の解析は端末内で完結し、録音した音声を当方サーバーへ送信しません。",
+        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
+      },
+    ],
+  },
+  {
+    id: "speechscope",
+    // 2026-11-16 に App Store で公開（¥3,000）。App Store id 6805709595。サポートURLはサイトのトップ。
+    // iPad 版に加え、Apple シリコンの Mac でも使える（1回の購入で両方）。
+    appStoreUrl: "https://apps.apple.com/jp/app/id6805709595",
+    name: { ja: "SpeechScope 実験音声学", en: "SpeechScope" },
+    kind: { ja: "iPad・Mac アプリ", en: "iPad and Mac app" },
+    status: "released",
+    summary: {
+      ja: "実験音声学を、実際に測りながら学ぶための教材アプリ（iPad・Mac）。",
+      en: "A courseware app for learning experimental phonetics by measuring real speech, on iPad and Mac.",
+    },
+    detail: {
+      ja: "19 のモジュールと 34 の実習・33 の解説で、録音・スペクトログラム・F0・フォルマント・声質の指標などを、手を動かしながら学べます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
+      en: "Nineteen modules with 34 exercises and 33 explanations take you through recording, spectrograms, F0, formants and voice-quality measures by doing them yourself. Analysis runs entirely on device; no audio leaves it.",
+    },
+    platforms: {
+      ja: "iPadOS 17.0 以降、および Apple シリコンの Mac（App Store で配信中。¥3,000 の買い切りで iPad 版と Mac 版の両方を使えます。アプリ内課金なし）",
+      en: "iPadOS 17.0 or later, and Macs with Apple silicon (on the App Store; a single ¥3,000 purchase covers both the iPad and Mac versions; no in-app purchases)",
+    },
+    support: [
+      {
+        ja: "音声の解析は端末内で完結し、録音した音声を当方サーバーへ送信しません。",
+        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
+      },
+      {
+        ja: "声質の指標は教育目的の測定です。医療機器ではなく、診断には使えません。",
+        en: "Voice-quality measures are for teaching. This is not a medical device and cannot be used for diagnosis.",
+      },
+    ],
+  },
   {
     id: "praat-ja",
     name: { ja: "Praat JA", en: "Praat JA" },
@@ -64,7 +125,7 @@ export const tools: Product[] = [
         en: "Praat itself is not bundled. It is fetched automatically from the official distribution on first launch, so an internet connection is required that one time. If the download fails, check your network and any security software.",
       },
       {
-        ja: "分析結果そのものに関する不具合は、まず公式版の Praat でも同じ結果になるかをご確認ください。公式版でも再現する場合、原因は Praat 本体側にあり、当研究所では対応できません。",
+        ja: "分析結果そのものに関する不具合は、まず公式版の Praat でも同じ結果になるかをご確認ください。公式版でも再現する場合、原因は Praat 本体側にあり、当方では対応できません。",
         en: "If the analysis results themselves look wrong, first check whether official Praat produces the same output. If it does, the cause lies in Praat itself and is outside what we can address.",
       },
       {
@@ -131,62 +192,6 @@ export const tools: Product[] = [
       {
         ja: "刺激リストと選択肢は設定部分を書き換えて差し替えられます。研究目的での調整はご相談ください。",
         en: "The stimulus list and response options can be swapped out by editing the configuration. Please get in touch about adjustments for research use.",
-      },
-    ],
-  },
-  {
-    id: "speechlab",
-    supportPath: "/speechlab",
-    // 表示名は Sp4Ev Lab（旧称 SpeechLab）。id とパスは旧称のまま。
-    // 2026-11-17 に App Store で公開（無料＋Pro ¥1,500）。
-    name: { ja: "Sp4Ev Lab", en: "Sp4Ev Lab" },
-    kind: { ja: "iPad・iPhone アプリ", en: "iPad and iPhone app" },
-    status: "released",
-    summary: {
-      ja: "学生・語学教師のための音声分析アプリ。",
-      en: "A speech analysis app for students and language teachers.",
-    },
-    detail: {
-      ja: "録音・再生、波形、広帯域／狭帯域スペクトログラム、F0・フォルマント、IPA キーボードでの区間ラベリングを iPad と iPhone で完結させます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
-      en: "Recording and playback, waveform, wide- and narrow-band spectrograms, F0 and formants, and interval labelling with an IPA keyboard, all on iPad and iPhone. Analysis runs entirely on device; no audio leaves it.",
-    },
-    platforms: {
-      ja: "iPadOS 17.0 / iOS 17.0 以降（App Store で配信中。基本機能は無料、Pro は買い切り ¥1,500）",
-      en: "iPadOS 17.0 / iOS 17.0 or later (on the App Store; core features free, Pro a one-time purchase)",
-    },
-    support: [
-      {
-        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
-        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
-      },
-    ],
-  },
-  {
-    id: "speechscope",
-    // 2026-11-16 に App Store で公開（¥3,000、導入価格 ¥2,000）。サポートURLはサイトのトップ。
-    name: { ja: "SpeechScope 実験音声学", en: "SpeechScope" },
-    kind: { ja: "iPad アプリ", en: "iPad app" },
-    status: "released",
-    summary: {
-      ja: "実験音声学を、実際に測りながら学ぶための教材アプリ。",
-      en: "A courseware app for learning experimental phonetics by measuring real speech.",
-    },
-    detail: {
-      ja: "19 のモジュールと 34 の実習・33 の解説で、録音・スペクトログラム・F0・フォルマント・声質の指標などを、手を動かしながら学べます。解析はすべて端末内で実行し、音声データを外部へ送信しません。",
-      en: "Nineteen modules with 34 exercises and 33 explanations take you through recording, spectrograms, F0, formants and voice-quality measures by doing them yourself. Analysis runs entirely on device; no audio leaves it.",
-    },
-    platforms: {
-      ja: "iPadOS 17.0 以降（App Store で配信中。買い切り、アプリ内課金なし）",
-      en: "iPadOS 17.0 or later (on the App Store; one-time purchase, no in-app purchases)",
-    },
-    support: [
-      {
-        ja: "音声の解析は端末内で完結し、録音した音声を当研究所サーバーへ送信しません。",
-        en: "Analysis is completed on device; recorded audio is never sent to our servers.",
-      },
-      {
-        ja: "声質の指標は教育目的の測定です。医療機器ではなく、診断には使えません。",
-        en: "Voice-quality measures are for teaching. This is not a medical device and cannot be used for diagnosis.",
       },
     ],
   },

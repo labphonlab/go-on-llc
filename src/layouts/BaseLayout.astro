@@ -16,12 +16,12 @@ interface Props {
 
 const DEFAULTS = {
   title: {
-    ja: "語音研究所 | Go-on Research Institute — 音声・言語・教育",
-    en: "Go-on Research Institute — speech, language, education",
+    ja: "言叢出版 — 音声・言語・教育",
+    en: "言叢出版 — speech, language, education",
   },
   description: {
-    ja: "語音研究所（Go-on Research Institute）は、石原　健による音声学・音韻論の研究と、その成果にもとづく専門書の執筆、講演、教育用ソフトウェアの制作の場です。論文に伴うデータと解析コードを公開しています。",
-    en: "Go-on Research Institute is where Takeshi Ishihara does research in phonetics and phonology, and the specialist writing, talks and educational software that follow from it, with the data and analysis code behind each paper published openly.",
+    ja: "言叢出版は、石原　健の屋号です。音声学・音韻論の研究と、その成果にもとづく専門書の執筆・出版、講演、教育用ソフトウェアの制作を行っています。論文に伴うデータと解析コードを公開しています。",
+    en: "言叢出版 is the trade name of Takeshi Ishihara, who does research in phonetics and phonology and the specialist writing, publishing, talks and educational software that follow from it, with the data and analysis code behind each paper published openly.",
   },
 };
 
@@ -37,7 +37,7 @@ const pageDescription = description ?? t(DEFAULTS.description, lang);
 const canonical = new URL(u(path, lang), Astro.site).href;
 const ogImage = new URL(u("/og.png"), Astro.site).href;
 
-// 法人ではなく個人事業（屋号：語音研究所）なので Person で表す。
+// 法人ではなく個人事業（屋号：言叢出版）なので Person で表す。
 // 住所・電話は載せない——特商法の表記で「請求があれば遅滞なく開示」とした以上、
 // 構造化データで自宅住所を常時公開しては意味がない。
 const operator = {
@@ -50,8 +50,8 @@ const operator = {
   description: t(DEFAULTS.description, "ja"),
   brand: {
     "@type": "Brand",
-    name: "語音研究所",
-    alternateName: "Go-on Research Institute",
+    name: "言叢出版",
+    // TODO(owner): English trade name undecided（alternateName は英語名が決まってから追加）
   },
   knowsAbout: ["音声学", "音韻論", "音声分析", "言語教育", "コーパス言語学"],
 };

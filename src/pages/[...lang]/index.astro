@@ -11,8 +11,7 @@ const { lang } = Astro.props as { lang: Lang };
 
 <BaseLayout lang={lang} path="/">
   <!--
-    Hero: 社名そのものが事業領域なので、辞書の見出し語のかたちで見せる。
-    見出し語 → 読み・音声表記・語義 の3段は、そのまま会社の説明になる。
+    Hero: 屋号を見出し語のかたちで見せる（屋号 → 読み）。
   -->
   <section class="container-page pt-16 pb-20 sm:pt-24 sm:pb-24">
     <p class="eyebrow">{home.eyebrow}</p>
@@ -21,7 +20,7 @@ const { lang } = Astro.props as { lang: Lang };
       class="mt-8 font-display font-medium leading-[0.85] tracking-tight text-ink"
       style="font-size: var(--text-hero)"
     >
-      語音
+      言叢出版
     </h1>
 
     <dl
@@ -30,14 +29,6 @@ const { lang } = Astro.props as { lang: Lang };
       <div>
         <dt class="sr-only">reading</dt>
         <dd class="text-muted">{t(home.reading, lang)}</dd>
-      </div>
-      <div>
-        <dt class="sr-only">transcription</dt>
-        <dd class="ipa text-ink">/ɡo.oɴ/</dd>
-      </div>
-      <div>
-        <dt class="sr-only">gloss</dt>
-        <dd class="ipa text-muted">{t(home.gloss, lang)}</dd>
       </div>
     </dl>
 
